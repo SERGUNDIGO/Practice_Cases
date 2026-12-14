@@ -1,0 +1,222 @@
+{
+  "paid_statuses": [
+    "paid"
+  ],
+  "users_tz_shift_hours": -3.0,
+  "median_trial_minus_registration_hours_before_shift": -2.98,
+  "conversion": {
+    "users_total": 1844880,
+    "users_with_trial_used_at": 22197,
+    "users_trial_paid_order": 22193,
+    "buyers_total": 19284,
+    "buyers_after_trial": 12437,
+    "buyers_without_trial": 6702,
+    "buyers_trial_only_after_purchase": 145,
+    "share_buyers_without_trial": 0.3475,
+    "trial_to_purchase_conversion": 0.5604,
+    "days_registration_to_purchase": {
+      "p10": 0.0,
+      "p25": 0.85,
+      "p50": 3.0,
+      "p75": 10.76,
+      "p90": 68.18,
+      "p99": 271.55
+    },
+    "days_registration_to_trial": {
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 6.09,
+      "p90": 57.77,
+      "p99": 233.52
+    },
+    "days_trial_to_purchase": {
+      "p10": 3.0,
+      "p25": 3.0,
+      "p50": 3.0,
+      "p75": 3.0,
+      "p90": 5.1,
+      "p99": 60.59
+    },
+    "repeat_buyers_share": 0.5477,
+    "trial_purchases_total": 12437,
+    "trial_purchases_at_72h_plus_minus_1h_%": 77.67,
+    "trial_purchases_within_30min_after_trial_%": 0.68,
+    "users_with_device": 1841758,
+    "users_without_device": 3122,
+    "buy_rate_users_with_device_%": 1.05,
+    "buy_rate_users_without_device_%": 0.0
+  },
+  "multiaccount": {
+    "strong_keys_groups_used": {
+      "device": 8473
+    },
+    "strong_keys_groups_skipped_too_common": {
+      "device": 415
+    },
+    "all_keys_groups_used": {
+      "device": 8473,
+      "ga4": 42,
+      "email_alias": 357,
+      "ip": 100607
+    },
+    "all_keys_groups_skipped_too_common": {
+      "device": 415,
+      "email_alias": 82,
+      "ip": 5000
+    },
+    "strong_clusters": 7234,
+    "strong_accounts_in_clusters": 22946,
+    "strong_cluster_size": {
+      "p50": 2.0,
+      "p90": 4.0,
+      "p99": 21.0,
+      "p100": 280.0
+    },
+    "strong_largest_cluster": 280,
+    "strong_size_le10_clusters_with_2plus_trials": 256,
+    "strong_size_le10_extra_trials": 325,
+    "strong_size_le10_extra_trials_share_%": 1.46,
+    "strong_clusters_with_2plus_trials": 322,
+    "strong_extra_trials": 514,
+    "strong_extra_trials_share_of_all_trials_%": 2.32,
+    "strong_hours_from_prev_trial_to_next_registration": {
+      "p10": -1141.49,
+      "p25": 45.15,
+      "p50": 384.84,
+      "p75": 1479.68,
+      "p90": 3012.12,
+      "p99": 6222.01
+    },
+    "strong_share_new_account_after_trial_end_72h_%": 71.01,
+    "all_clusters": 34375,
+    "all_accounts_in_clusters": 177884,
+    "all_cluster_size": {
+      "p50": 2.0,
+      "p90": 4.0,
+      "p99": 9.0,
+      "p100": 84605.0
+    },
+    "all_largest_cluster": 84605,
+    "all_size_le10_clusters_with_2plus_trials": 426,
+    "all_size_le10_extra_trials": 534,
+    "all_size_le10_extra_trials_share_%": 2.41,
+    "all_clusters_with_2plus_trials": 471,
+    "all_extra_trials": 5695,
+    "all_extra_trials_share_of_all_trials_%": 25.66,
+    "all_hours_from_prev_trial_to_next_registration": {
+      "p10": -2793.0,
+      "p25": -954.89,
+      "p50": -34.46,
+      "p75": 3.79,
+      "p90": 11.7,
+      "p99": 2421.73
+    },
+    "all_share_new_account_after_trial_end_72h_%": 7.52,
+    "email_alias_groups_2plus": 439,
+    "referrals_total": 581,
+    "referrers_total": 495,
+    "referrers_with_5plus": 3,
+    "referrals_same_cluster_as_referrer_%": 3.27,
+    "suspicious_referrers": 2,
+    "referrals_from_suspicious_referrers": 25,
+    "bought_rate_referred_%": 21.0
+  },
+  "ads_limits": {
+    "ad_views_total": 7552651,
+    "users_with_ad_views": 414504,
+    "ad_views_per_user_day": {
+      "p50": 2.0,
+      "p75": 5.0,
+      "p90": 9.0,
+      "p99": 25.0
+    },
+    "ad_views_per_user_month": {
+      "p50": 3.0,
+      "p75": 10.0,
+      "p90": 30.0,
+      "p99": 161.0
+    },
+    "share_user_days_with_2plus_views_%": 64.0,
+    "share_user_months_with_5plus_views_%": 40.61,
+    "buy_rate_ad_viewers_%": 1.18,
+    "buy_rate_non_viewers_%": 1.01,
+    "note": "В БД нет объёма трафика (user_connection_logs хранит только факт подключения). Оптимальные лимиты в МБ считаются по логам трафика из logs.zip; здесь реклама служит прокси: сколько пользователей упирается в лимит."
+  },
+  "incidents": {
+    "blocks_total": 246,
+    "blocks_users": 204,
+    "blocks_by_type": {
+      "BAN_TEMP": 241,
+      "BAN_FOREVER": 5
+    },
+    "blocks_by_reason": {
+      "Превышен лимит запросов": 246
+    },
+    "negative_duration_blocks": 105,
+    "duration_min_quantiles": {
+      "p1": -150.0,
+      "p50": 30.0,
+      "p99": 289093.5
+    },
+    "negative_duration_first_start": "2025-05-07 06:31:22.532230",
+    "negative_duration_median_min": -150.0,
+    "users_with_3plus_blocks": 6,
+    "reblock_gap_min": {
+      "p25": 0.32,
+      "p50": 3.44,
+      "p75": 106.81,
+      "p90": 738.41
+    },
+    "reblock_within_60min_share_of_repeats_%": 69.05,
+    "reblock_within_60min_%_by_negative_duration": {
+      "False": 33.33,
+      "True": 88.89
+    },
+    "days_registration_to_first_block": {
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.01,
+      "p90": 0.18,
+      "p99": 3.68
+    },
+    "buy_rate_blocked_users_%": 0.0,
+    "buy_rate_other_users_%": 1.05,
+    "tasks_total": 387,
+    "tasks_failed": 29,
+    "failed_share_create_%": 10.08,
+    "failed_share_update_%": 2.33,
+    "error_classes": {
+      "ssh: не подошёл пароль/метод": 13,
+      "remna: некорректный ответ API": 5,
+      "ssh: таймаут/отказ порта": 4,
+      "ssh: обрыв соединения": 3,
+      "remna: remark длиннее 40 символов": 3,
+      "ssh: нет SFTP": 1
+    },
+    "ips_with_error": 20,
+    "ips_with_error_later_succeeded_%": 70.0
+  },
+  "activity": {
+    "users_with_connections": 1284028,
+    "active_days_buyers": {
+      "p25": 8.0,
+      "p50": 23.0,
+      "p75": 53.0
+    },
+    "active_days_non_buyers": {
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 5.0
+    },
+    "days_first_connection_to_purchase": {
+      "p10": 0.41,
+      "p25": 0.76,
+      "p50": 3.43,
+      "p75": 5.92,
+      "p90": 38.34,
+      "p99": 174.12
+    }
+  }
+}

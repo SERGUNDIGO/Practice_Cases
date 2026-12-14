@@ -1,0 +1,101 @@
+﻿error_class,two_tags_before,count
+прочее,Dio Retry -> Dio Retry,788142
+нет сети/DNS,WebSocketClient -> WebSocketClient,490270
+таймаут,WebSocketClient -> WebSocketClient,50251
+прочее,ProfilePollingService -> Dio Pulling,23909
+websocket,WebSocketClient -> WebSocketClient,9923
+прочее,Dio App Request -> WebSocketAccessTokenSync,6159
+прочее,WebSocketService -> WebSocketAccessTokenSync,5156
+прочее,Main -> Main,5024
+прочее,ApiDomainProvider -> Dio Pulling,4945
+прочее,Main -> Dio App Request,4799
+push/FCM,Dio Retry -> Dio Retry,4562
+прочее,ApiDomainProvider -> Dio App Request,4431
+таймаут,Main -> Main,4387
+VPN/Xray/ядро,Main -> Main,4079
+прочее,WhitelistCheck -> WhitelistCheck,3536
+таймаут,RemoteConfig -> RemoteConfig,3355
+прочее,Main -> Pulling,2654
+прочее,WebSocketClient -> WebSocketClient,2579
+прочее,Dio Retry -> GlobalPushTopicSubscription,2385
+прочее,WebSocketClient -> WebSocketService,2218
+прочее,WebSocketService -> WebSocketService,1988
+прочее,WebSocketAccessTokenSync -> Dio App Request,1962
+нет сети/DNS,Main -> Main,1741
+прочее,Dio App Request -> WhitelistCheck,1655
+прочее,Dio Retry -> ProfilePollingService,1623
+push/FCM,RemoteConfig -> RemoteConfig,1595
+прочее,Main -> Dio Retry,1567
+таймаут,Dio Retry -> Dio Retry,1244
+прочее,WebSocketService -> WhitelistCheck,1150
+прочее,RootZoneErrorHandler -> RootZoneErrorHandler,931
+прочее,Dio App Request -> Dio App Request,819
+прочее,Dio App Request -> RootZoneErrorHandler,768
+прочее,Dio App Request -> Main,721
+прочее,ApiDomainProvider -> Dio Refresh,661
+прочее,Dio App Request -> ProfilePollingService,607
+прочее,Dio Retry -> WhitelistCheck,604
+прочее,Dio Refresh -> Dio Retry,550
+прочее,Dio Retry -> Main,549
+VPN/Xray/ядро,WebSocketClient -> WebSocketService,499
+прочее,Dio App Request -> Dio Retry,481
+push/FCM,Main -> Main,458
+прочее,Main -> WhitelistCheck,446
+прочее,Dio Refresh -> Dio Refresh,368
+прочее,ProfilePollingService -> Dio App Request,349
+push/FCM,WebSocketClient -> WebSocketClient,349
+таймаут,Dio App Request -> ProfilePollingService,333
+таймаут,Main -> WebSocketService,324
+прочее,PushTokensSyncService -> Dio App Request,308
+прочее,ApiDomainProvider -> Dio Retry,305
+прочее,Main -> Dio Refresh,294
+push/FCM,Dio Retry -> GlobalPushTopicSubscription,289
+нет сети/DNS,Dio App Request -> Dio App Request,285
+прочее,WhitelistCheck -> Main,280
+прочее,ProfilePollingService -> Dio Retry,276
+таймаут,WebSocketClient -> ProfilePollingService,276
+нет сети/DNS,ApiDomainProvider -> Dio Refresh,265
+нет сети/DNS,Dio Retry -> Dio Retry,260
+прочее,Main -> WebSocketService,258
+таймаут,Dio App Request -> Dio App Request,256
+таймаут,WebSocketService -> WebSocketService,248
+прочее,AppLifecycleNotifier -> ProfilePollingService,243
+нет сети/DNS,Main -> WebSocketClient,242
+push/FCM,Dio App Request -> GlobalPushTopicSubscription,235
+push/FCM,Dio App Request -> RootZoneErrorHandler,233
+таймаут,WebSocketClient -> GlobalPushTopicSubscription,218
+прочее,Dio Pulling -> ProfilePollingService,207
+прочее,Main -> ProfilePollingService,199
+прочее,Dio Retry -> ApiDomainProvider,199
+нет сети/DNS,Dio App Request -> ProfilePollingService,192
+таймаут,Main -> Dio App Request,189
+прочее,NotificationManager -> Main,188
+прочее,FcmCloudMessagingService -> GlobalPushTopicSubscription,187
+таймаут,ApiDomainProvider -> Dio App Request,184
+прочее,Dio Retry -> Dio App Request,175
+VPN/Xray/ядро,Dio App Request -> Dio App Request,175
+push/FCM,Main -> Dio Retry,173
+прочее,ProfilePollingService -> ProfilePollingService,170
+таймаут,Dio App Request -> RootZoneErrorHandler,169
+прочее,WhitelistCheck -> Dio Retry,165
+сервер 5xx,Dio Retry -> Dio Retry,165
+нет сети/DNS,WebSocketClient -> Dio App Request,160
+push/FCM,Dio App Request -> Dio App Request,152
+push/FCM,WebSocketService -> WebSocketService,147
+push/FCM,Main -> CloudMessagingServiceFactory,145
+прочее,Retry -> Retry,139
+таймаут,Main -> RemoteConfig,137
+нет сети/DNS,Main -> RemoteConfig,136
+нет сети/DNS,ApiDomainProvider -> Dio App Request,135
+VPN/Xray/ядро,Main -> WebSocketService,121
+прочее,Main -> GlobalPushTopicSubscription,120
+прочее,WebSocketService -> Main,115
+прочее,Dio App Request -> CyclicConnectionConfigManager,115
+прочее,WebSocketService -> Dio App Request,109
+прочее,ProfilePollingService -> GlobalPushTopicSubscription,108
+таймаут,AppLifecycleNotifier -> ProfilePollingService,105
+прочее,WebSocketClient -> GlobalPushTopicSubscription,103
+push/FCM,Dio App Request -> Main,101
+прочее,GlobalPushTopicSubscription -> Dio Retry,100
+прочее,ProfileRefreshManager -> Dio App Request,95
+push/FCM,Dio Retry -> ProfilePollingService,93

@@ -1,0 +1,101 @@
+﻿tag,message_template,count
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/verify Method: GET Headers: accept,616970
+WebSocketService,connect failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: No address associated with hos ,234253
+WebSocketClient,Handshake failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: No address associated with h ,223115
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/verify Method: GET Headers: accept,211236
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/notifications/unread-count Method: GET ,149782
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/notifications/unread-count Method: GET ,51781
+WebSocketService,connect failed: TimeoutException after N:N:N.N: Future not completed StackTrace ,29743
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/app/info Method: POST Headers: accept: ,29723
+WebSocketClient,Handshake failed: TimeoutException after N:N:N.N: Future not completed StackTrace ,25583
+Dio Pulling,Network exception BaseUrl: https://api.pipster.ru/api/ Path: /vN/user/profile Method: GET Headers: accept: application/json | Content-Type: ,23334
+ProfilePollingService.poll(),DioException [bad response]: This exception was thrown because the response has a status code of 401 and RequestOptions.validateStatus was T,22210
+WebSocketService,connect failed: WebSocketChannelException: WebSocketException: Connection to 'https://api.pipster.win:N/api/vN/notifications/ws#' was not u ,14754
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/user/profile Method: GET Headers: accep,13645
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/app/info Method: POST Headers: accept: ,10191
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/user/profile Method: GET Headers: accep,9167
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/device/push-tokens Method: POST He,8750
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/location/link?autoSelect=true Method: G,6438
+WebSocketClient,Handshake failed: WebSocketChannelException: WebSocketException: Connection to 'https://api.pipster.win:N/api/vN/notifications/ws#' was not ,5711
+VpnBloc,Exception occurred during to get new configuration: DioException [bad response]: This exception was thrown because the response has a statu ,5682
+CyclicConnectionConfigManager,"Error getting server config: DioException(type=DioExceptionType.badResponse, status=400, path=api/vN/location/link?autoSelect=true, message ",5655
+WebSocketService,"connect failed: PlatformException(Unexpected security result code, Code: -N, Message: User interaction is not allowed., -N, null) StackTrace",5125
+WebSocketService,connect failed: WebSocketChannelException: HandshakeException: Connection terminated during handshake StackTrace ,4731
+Dio Retry,RetryInterceptor: Retry failed at attempt N for api/vN/auth/verify StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** ***,4684
+Dio Pulling,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/user/profile Method: GET Headers: accep,4581
+WebSocketClient,Handshake failed: WebSocketChannelException: HandshakeException: Connection terminated during handshake StackTrace ,4434
+ProfileRefreshManager,"Exception occurred on app resumed in lifecycle service: DioException [unknown]: null Error: HttpException: Connection reset by peer, uri = h",4328
+ProfilePollingService.poll(),"DioException [connection timeout]: The request connection took longer than N:N:N.N and it was aborted. To get rid of this exception, try ra ",4095
+Main,"[VpnBlocObserver] Failed to schedule notification: PlatformException(exact_alarms_not_permitted, Exact alarms are not permitted, null, null ",3946
+RemoteConfig,RemoteConfig fetch failed. Error: TimeoutException after N:N:N.N: RemoteConfig fetchAndActivate exceeded N:N:N.N. StackTrace ***            ,3271
+WebSocketService,"connect failed: WebSocketChannelException: SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = N), addre ",3017
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/device/push-tokens Method: POST He,2950
+WebSocketClient,"Handshake failed: WebSocketChannelException: SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = N), add ",2853
+RemoteConfig,SN config fetch failed. Error: DioException [connection timeout]: The request connection took longer than N:N:N.N and it was aborted. To ge ,2846
+Pulling,Network exception BaseUrl: https://api.pipster.ru/api/ Path: /vN/user/profile Method: GET Headers: accept: application/json | Content-Type: ,2725
+Dio Retry,RetryInterceptor: Retry failed at attempt N for api/vN/app/info StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** **,2404
+Main,[SplashBloc] App init step failed: fetchAppInfo. Error: DioException [connection timeout]: The request connection took longer than N:N:N.N S,2086
+ProfileRefreshManager,Exception occurred on app resumed in lifecycle service: DioException [connection timeout]: The request connection took longer than N:N:N.N S,1704
+WebSocketService,"connect failed: WebSocketChannelException: SocketException: Connection refused (OS Error: Connection refused, errno = N), address = api.pip ",1676
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/location/link?autoSelect=true Method: G,1613
+PushTokensSyncService,Push tokens sync failed: DioException [connection timeout]: The request connection took longer than N:N:N.N and it was aborted. To get rid S,1469
+RemoteConfig,RemoteConfig fetch failed. Error: [firebase_remote_config/internal] internal remote config fetch error StackTrace ***            *** *** ***,1407
+Dio Pulling,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.org/ Path: api/vN/user/profile Method: GET Headers: accep,1382
+Main,[ProfilePollingServiceImpl._poll()]: DioException [connection timeout]: The request connection took longer than N:N:N.N and it was aborted. ,1376
+Dio Retry,RetryInterceptor: Retry failed at attempt N for api/vN/notifications/unread-count StackTrace ***            *** *** *** *** *** *** *** *** ,1346
+Main,[ProfilePollingServiceImpl._poll()]: DioException [connection error]: The connection errored: Failed host lookup: 'api.pipster.ru' This ind ,1299
+Main,"Token refresh failed StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, tid: <hex>, name N.ui os:",1297
+Main,"Failed to refresh tokens StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, tid: <hex>, name N.ui",1268
+Main,"Exception occurred during to creating log archive StackTrace ***       *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, t",1204
+WebSocketClient,"Handshake failed: WebSocketChannelException: SocketException: Connection refused (OS Error: Connection refused, errno = N), address = api.p ",1199
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/guest-login Method: POST Headers: ,1122
+Main,"createLogZipFile returned null StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, tid: <hex>, nam",1117
+ProfilePollingService.poll(),DioException [bad response]: This exception was thrown because the response has a status code of 502 and RequestOptions.validateStatus was T,1116
+Main,"Token refresh failed without auth rejection, keeping session StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *",1080
+Dio Retry,RetryInterceptor: Retry failed at attempt N for api/vN/user/profile StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** **,1079
+RemoteConfig,SN fetch for API domain failed. Error: DioException [connection timeout]: The request connection took longer than N:N:N.N and it was aborte ,955
+WebSocketClient,"Handshake failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: Запрошенное имя верно, но да ",934
+WebSocketService,"connect failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: Запрошенное имя верно, но данн ",934
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/app/log/link Method: POST Headers: acce,915
+Dio Retry,RetryInterceptor: Retry failed at attempt N for api/vN/auth/device/push-tokens StackTrace ***            *** *** *** *** *** *** *** *** ***,885
+ProfilePollingService.poll(),DioException [connection error]: The connection errored: Failed host lookup: 'api.pipster.win' This indicates an error which most likely ca ,868
+Main,Exception occurred while starting the VPN: Exception: vpn_worker exited with code N: exit status N StackTrace package:flutter_xray_plugin/sr,774
+VpnBloc,Exception occurred while starting the VPN: Exception: vpn_worker exited with code N: exit status N StackTrace package:flutter_xray_plugin/sr,774
+Dio Refresh,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/refresh Method: POST Headers: acce,765
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/refresh Method: POST Headers: acce,762
+Main,"Token refresh failed for waiting request StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, tid: ",753
+WebSocketService,WS token sync failed with server error: DioException [bad response]: This exception was thrown because the response has a status code of 50 ,739
+Main,[RewardedAdManager.loader] Ad failed to load: Ad failed to load with unit id R-M-N-N and code N: Ad request failed with network error. Plea ,729
+WebSocketService,connect failed: DioException [bad response]: This exception was thrown because the response has a status code of 502 and RequestOptions.val ,725
+Dio Retry,Network exception BaseUrl: https://api.pipster.ru/api/ Path: vN/app/info Method: POST Headers: accept: application/json | Content-Type: appl,712
+RemoteConfig,SN fetch for telegramProxyEndpoints failed. Error: DioException [connection timeout]: The request connection took longer than N:N:N.N and i ,709
+WebSocketService,"connect failed: WebSocketChannelException: SocketException: Software caused connection abort (OS Error: Software caused connection abort, e ",682
+Main,"Token refresh failed, logging out user StackTrace ***            *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** pid: N, tid: <h",681
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.org/ Path: api/vN/app/info Method: POST Headers: accept: ,612
+Main,Network exception BaseUrl: https://api.pipster.ru/api/ Path: /vN/user/profile Method: GET Headers: accept: application/json | Content-Type: ,605
+Main,Exception occurred while starting the VPN: TimeoutException: Vpn did not turn on within the allotted time (N seconds) StackTrace ***        ,583
+VpnBloc,Exception occurred while starting the VPN: TimeoutException: Vpn did not turn on within the allotted time (N seconds) StackTrace ***        ,581
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/auth/guest-login Method: POST Headers: ,580
+WebSocketClient,"Handshake failed: WebSocketChannelException: SocketException: Software caused connection abort (OS Error: Software caused connection abort, ",568
+WebSocketService,"connect failed: WebSocketChannelException: HttpException: Connection reset by peer, uri = https://api.pipster.win:N/api/vN/notifications/ws ",532
+Main,Timed out while stopping the VPN: TimeoutException: Vpn did not turn off within the allotted time (N seconds) StackTrace ***            *** ,513
+WebSocketClient,"Handshake failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: Этот хост неизвестен, errno S",509
+WebSocketService,"connect failed: WebSocketChannelException: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: Этот хост неизвестен, errno = S",509
+PushTokensSyncService,Push tokens sync failed: DioException [connection error]: The connection errored: Failed host lookup: 'api.pipster.win' This indicates an e ,500
+WebSocketClient,"Handshake failed: WebSocketChannelException: HttpException: Connection reset by peer, uri = https://api.pipster.win:N/api/vN/notifications/ ",492
+ProfileRefreshManager,Exception occurred on app resumed in lifecycle service: DioException [connection error]: The connection errored: Failed host lookup: 'api.p ,464
+ProfileRefreshManager,Exception occurred on app resumed in lifecycle service: DioException [bad response]: This exception was thrown because the response has a s ,456
+ProfilePollingService.poll(),DioException [bad response]: This exception was thrown because the response has a status code of 504 and RequestOptions.validateStatus was T,420
+Main,[SplashBloc] App init step failed: fetchAppInfo. Error: DioException [connection error]: The connection errored: Failed host lookup: 'api.p ,413
+Main,[SplashBloc] App init step failed: fetchAppInfo. Error: DioException [connection error]: The connection errored: Connection reset by peer T ,406
+ProfileRefreshManager,Exception occurred on app resumed in lifecycle service: DioException [unknown]: null Error: HandshakeException: Connection terminated during,402
+ProfileRefreshManager,Exception occurred on app resumed in lifecycle service: DioException [connection error]: The connection errored: Connection reset by peer T ,402
+Main,"[RewardedAdManager.loader] Ad failed to load: Ad failed to load with unit id R-M-N-N and code N: Ad request completed successfully, but the ",393
+RemoteConfig,SN fetch for API domain failed. Error: DioException [connection error]: The connection errored: Connection reset by peer This indicates an E,359
+RemoteConfig,SN fetch for telegramProxyEndpoints failed. Error: DioException [connection error]: The connection errored: Connection reset by peer This i ,357
+WebSocketService,"connect failed: WebSocketChannelException: HttpException: Connection closed before full header was received, uri = https://api.pipster.win: ",340
+Dio Retry,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/user/boost-trafic Method: POST Headers:,335
+VpnBloc,Exception occurred during to get new configuration: DioException [connection timeout]: The request connection took longer than N:N:N.N and S,330
+Dio App Request,Network Exception Network exception [Request Options] BaseUrl: https://api.pipster.win/ Path: api/vN/app/log/link Method: POST Headers: acce,316
+RemoteConfig,SN config fetch failed. Error: DioException [connection error]: The connection errored: Failed host lookup: 'sN.twcstorage.ru' This indicat ,309
+WebSocketClient,"Handshake failed: WebSocketChannelException: HttpException: Connection closed before full header was received, uri = https://api.pipster.wi ",308

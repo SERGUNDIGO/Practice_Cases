@@ -1,0 +1,19 @@
+﻿platform,users,trial,bought,trial_rate_%,buy_rate_%
+?/другое/пусто,1299297,15523,13607,1.19,1.05
+mobile/android,422036,4465,3720,1.06,0.88
+mobile/huawei,72181,981,826,1.36,1.14
+mobile/apple,25030,420,349,1.68,1.39
+mobile/windows,8622,278,211,3.22,2.45
+web-extension/windows,7876,150,189,1.9,2.4
+нет устройства,3122,0,0,0.0,0.0
+web-extension/другое/пусто,1455,3,4,0.21,0.27
+desktop/apple,1345,100,122,7.43,9.07
+web/другое/пусто,1277,145,128,11.35,10.02
+web/windows,956,55,41,5.75,4.29
+tv/android,652,7,14,1.07,2.15
+desktop/windows,532,44,50,8.27,9.4
+web/apple,209,17,17,8.13,8.13
+web-extension/apple,197,4,5,2.03,2.54
+web-extension/android,86,1,1,1.16,1.16
+web/android,6,0,0,0.0,0.0
+string/другое/пусто,1,0,0,0.0,0.0

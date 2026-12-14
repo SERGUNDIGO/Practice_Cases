@@ -1,0 +1,151 @@
+﻿error_class,event_right_before,count
+прочее,Dio Retry: Network request,783647
+нет сети/DNS,WebSocketClient: status update connected=false,230578
+нет сети/DNS,WebSocketClient: WS handshake headers: {Authorization: Bearer <t>,199483
+нет сети/DNS,WebSocketClient: Waiting for handshake ready,60181
+таймаут,WebSocketClient: status update connected=false,25587
+прочее,Dio Pulling: Network request <uuid> to /vN/user/profile,23265
+таймаут,WebSocketClient: WS handshake headers: {Authorization: Bearer <t>,21803
+прочее,Dio App Request: Network request,12245
+прочее,Dio Retry: Network Exception,7045
+прочее,Dio Pulling: Network request,5639
+прочее,WebSocketAccessTokenSync: WS token sync REST call failed (null): DioException [unknown]: null,5269
+прочее,WebSocketAccessTokenSync: WS token sync: requesting auth verify via REST,5156
+websocket,WebSocketClient: status update connected=false,4912
+websocket,WebSocketClient: WS handshake headers: {Authorization: Bearer <t>,4689
+push/FCM,Dio Retry: Network request,4281
+VPN/Xray/ядро,Main: Updating animation state from: connecting to connected,3929
+таймаут,RemoteConfig: RemoteConfig fetchAndActivate failed after Nms. Error: TimeoutExceptio,3483
+таймаут,Main: [BOOTSTRAP] initializePlatformServices took Nms,3461
+прочее,"WhitelistCheck: Finished, trigger=WhitelistCheckTrigger.backendFailure, verdict=Whitel",3444
+прочее,GlobalPushTopicSubscription: Global notification topic subscribe failed (attempt N): TimeoutExcepti,2911
+таймаут,WebSocketClient: Waiting for handshake ready,2822
+прочее,Pulling: Network request,2722
+прочее,WebSocketClient: WS handshake headers: {Authorization: Bearer <t>,1813
+прочее,"ProfilePollingService: App hidden, stop polling",1773
+прочее,"WhitelistCheck: Started, trigger=WhitelistCheckTrigger.backendFailure",1720
+push/FCM,RemoteConfig: RemoteConfig fetchAndActivate failed after Nms. Error: [firebase_remot,1399
+прочее,"ProfilePollingService: App resumed, attempt to start polling",1302
+нет сети/DNS,Main: [BOOTSTRAP] initializePlatformServices took Nms,1251
+прочее,WebSocketService: scheduling reconnect in Ns (attempt N),1237
+таймаут,Dio Retry: Network request,1221
+прочее,"WebSocketService: network transition started (connecting), WS torn down for route change",1147
+прочее,"RootZoneErrorHandler: PathNotFoundException: Cannot open file, path = '/data/user/N/com.vipi",949
+прочее,"WhitelistCheck: Skipped before start: error type=DioExceptionType.badResponse, inner=n",887
+прочее,Main: Splash page handled new state: Instance of 'SplashLoading',865
+прочее,Main: [SplashMetrics] splash finished: outcome=SplashLoadingOutcome.appInitF,859
+прочее,"WebSocketService: network transition started (disconnecting), WS torn down for route cha",829
+прочее,Dio Refresh: Network request,790
+прочее,Main: [BOOTSTRAP][DEFERRED] initializePlatformServicesDeferred took Nms,752
+прочее,WebSocketAccessTokenSync: WS token sync failed with server error 502,725
+push/FCM,Dio Retry: Network Exception,717
+прочее,Dio Refresh: Network Exception,679
+нет сети/DNS,Dio App Request: Network request,673
+прочее,Main: Network request,608
+прочее,RootZoneErrorHandler: DioException [connection timeout]: The request connection took longer ,599
+push/FCM,GlobalPushTopicSubscription: Global notification topic subscribe failed (attempt N): TimeoutExcepti,596
+таймаут,"ProfilePollingService: App hidden, stop polling",586
+прочее,Dio App Request: Network response,575
+прочее,Dio Retry: Network request <uuid> to vN/app/info,540
+прочее,WebSocketClient: heartbeat pong received,528
+таймаут,Dio App Request: Network request,509
+VPN/Xray/ядро,"WebSocketService: network transition started (connecting), WS torn down for route change",499
+таймаут,Main: Splash page handled new state: Instance of 'SplashLoading',484
+прочее,Main: User logged out successfully,433
+прочее,WebSocketService: client status changed: connected=true manual=false networkTransition=f,415
+таймаут,Dio App Request: Network response,412
+прочее,WhitelistCheck: Phase=WhitelistCheckPhase.probingResources,410
+прочее,Main: [BOOTSTRAP] initializePlatformServices took Nms,406
+прочее,WebSocketService: connect skipped: connect already in progress pendingForce=true,402
+таймаут,GlobalPushTopicSubscription: Global notification topic subscribe failed (attempt N): TimeoutExcepti,396
+таймаут,"ProfilePollingService: App resumed, attempt to start polling",371
+прочее,WhitelistCheck: Skipped: cooldown active,355
+прочее,WebSocketClient: Waiting for handshake ready,339
+прочее,"WebSocketService: network transition started (disconnecting), no active WS",330
+нет сети/DNS,Dio Refresh: Network request,329
+websocket,WebSocketClient: Waiting for handshake ready,322
+таймаут,"WebSocketService: network transition started (disconnecting), WS torn down for route cha",301
+push/FCM,WebSocketClient: WS handshake headers: {Authorization: Bearer <t>,298
+нет сети/DNS,Dio Retry: Network request,292
+нет сети/DNS,"ProfilePollingService: App resumed, attempt to start polling",289
+прочее,ApiDomainProvider: Using domain from remote: https://api.pipster.win/,288
+прочее,Dio App Request: Network Exception,282
+нет сети/DNS,WebSocketClient: Disconnecting,279
+прочее,Main: Waiting for existing token refresh to complete,271
+прочее,"WhitelistCheck: Details: connectivity=ConnectivityGateVerdict.wifiPresent, ip=null, mc",269
+прочее,Main: Unhandled app exception: DioException [connection timeout]: The reques,257
+push/FCM,Dio App Request: Network request,248
+прочее,WhitelistCheck: Phase=WhitelistCheckPhase.analyzingNetwork,217
+прочее,Main: VPN successfully turned on in N milliseconds,212
+прочее,Dio Retry: Network request <uuid> to /vN/user/profile,208
+push/FCM,RootZoneErrorHandler: DioException [connection timeout]: The request connection took longer ,201
+прочее,Main: [BOOTSTRAP][DEFERRED] initializeCloudMessaging took Nms,193
+прочее,Main: Updating animation state from: connecting to connected,186
+прочее,Dio Retry: Network response,185
+прочее,FcmCloudMessagingService: FCM subscribed to topic: production-vN-global-notification-topic,184
+сервер 5xx,Dio Retry: Network Exception,183
+прочее,Main: [WhitelistSessionActionHandler] VPN stopped after whitelist detection,179
+VPN/Xray/ядро,Dio App Request: Network response,178
+таймаут,WebSocketService: connect skipped: connect already in progress pendingForce=true,174
+нет сети/DNS,Main: Waiting for existing token refresh to complete,169
+таймаут,RootZoneErrorHandler: DioException [connection timeout]: The request connection took longer ,167
+прочее,"GlobalPushTopicSubscription: Subscribed to global notification topic ""production-vN-global-notifica",163
+прочее,"Main: Unhandled app exception: PathNotFoundException: Cannot open file, path",162
+прочее,AppLifecycleNotifier: App lifecycle state changed to: AppLifecycleState.inactive,161
+таймаут,Main: [SplashMetrics] splash finished: outcome=SplashLoadingOutcome.appInitF,155
+прочее,Main: Splash page handled new state: Instance of 'SplashFailure',150
+прочее,Main: [StartPage] Guest login failed,149
+прочее,Main: VPN successfully turned off in N milliseconds,147
+push/FCM,"ProfilePollingService: App resumed, attempt to start polling",146
+push/FCM,Main: [SplashMetrics] splash finished: outcome=SplashLoadingOutcome.appInitF,144
+прочее,ApiDomainProvider: Using fallback domain: https://api.pipster.win/,139
+прочее,Retry: Network request,139
+нет сети/DNS,RemoteConfig: Fetching unified SN config JSON.,136
+прочее,Main: Request retry successful,125
+таймаут,Dio Retry: Network response,122
+прочее,RootZoneErrorHandler: DioException [unknown]: null,122
+push/FCM,"CloudMessagingServiceFactory: Platform is iOS/macOS, using FCM",122
+VPN/Xray/ядро,"WebSocketService: network transition started (connecting), no active WS",121
+401: токен недействителен,Dio App Request: Network Exception,119
+прочее,Main: Vpn button tapped,118
+push/FCM,WebSocketService: scheduling reconnect in Ns (attempt N),116
+нет сети/DNS,Main: [BOOTSTRAP][DEFERRED] initializePlatformServicesDeferred took Nms,114
+таймаут,Main: [GeofilesService] Geoip files are up to date,114
+прочее,"WhitelistCheck: Details: connectivity=ConnectivityGateVerdict.other, ip=null, mcc=null",112
+прочее,Main: [MobileAdsRepositoryImpl.loadRewardedAd] Rewarded ad failed to load: A,110
+прочее,WhitelistCheck: Joining in-flight check,109
+прочее,CyclicConnectionConfigManager: Returning link: <ip>-N-xtls-inbound,101
+прочее,ProfilePollingService: No subscription detected,98
+таймаут,"WhitelistCheck: Finished, trigger=WhitelistCheckTrigger.backendFailure, verdict=Whitel",96
+push/FCM,Main: [VPN] Xray geo assets directory (from getVpnAssetsDir): null (will use,94
+прочее,Main: Unhandled app exception: DioException [bad response]: This exception w,92
+нет сети/DNS,ApiDomainProvider: Using fallback domain: https://api.pipster.win/,90
+push/FCM,"WhitelistCheck: Finished, trigger=WhitelistCheckTrigger.backendFailure, verdict=Whitel",90
+нет сети/DNS,"GlobalPushTopicSubscription: Subscribed to global notification topic ""production-vN-global-notifica",88
+прочее,Dio Retry: RetryInterceptor: Retrying api/vN/app/info (attempt: N),87
+прочее,Main: Updating animation state from: connected to disconnecting,87
+прочее,"WhitelistCheck: Details: connectivity=ConnectivityGateVerdict.mobileOnly, ip=GeoGateVe",86
+прочее,Main: Updating animation state from: connecting to disconnected,83
+прочее,WebSocketAccessTokenSync: WS token sync REST call failed (null): DioException [connection timeou,80
+таймаут,FcmCloudMessagingService: FCM subscribed to topic: production-vN-global-notification-topic,78
+таймаут,Main: [BOOTSTRAP][DEFERRED] initializePlatformServicesDeferred took Nms,76
+прочее,Main: cancel all notifications,70
+прочее,ProfilePollingService: Basic subscription detected,69
+прочее,Main: [GeofilesService] Geoip files are up to date,68
+прочее,Main: Unhandled app exception: DioException [unknown]: null,68
+прочее,Main: Unhandled app exception: DioException [connection error]: The connecti,67
+таймаут,"WebSocketService: network transition started (connecting), WS torn down for route change",66
+прочее,"WebSocketService: network transition started (connecting), no active WS",64
+push/FCM,Main: Splash page handled new state: Instance of 'SplashLoading',63
+push/FCM,"ProfilePollingService: App hidden, stop polling",62
+нет сети/DNS,Main: Starting new token refresh process,61
+push/FCM,ApiDomainProvider: Using fallback domain: https://api.pipster.win/,60
+нет сети/DNS,Main: Updating animation state from: connected to disconnecting,59
+нет сети/DNS,Main: Received 401 error for api/vN/app/info with Request-ID: <uuid>,58
+нет сети/DNS,Dio App Request: Network response,58
+прочее,WebSocketService: reconnect skipped: manual=false autoReconnect=true networkTransition=t,58
+таймаут,Main: Vpn button tapped,57
+прочее,Main: Log daemon already init,55
+websocket,GlobalPushTopicSubscription: Global notification topic subscribe failed (attempt N): TimeoutExcepti,54
+VPN/Xray/ядро,Main: Updating animation state from: disconnecting to disconnected,54
+push/FCM,WebSocketClient: Waiting for handshake ready,51
